@@ -90,7 +90,23 @@
       "symbol": "agEUR",
       "name": "agEUR (Portal)",
       "decimals": 8,
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/CbNYA9n3927uXUukee2Hf4tm3xxkffJPPZvGazc2EAH1/logo.png",
+          },
+    "utility-token": {
+      "name": "utility-token",
+      "description": "Tokens that are designed to be spent within a certain blockchain e>
+    },
+    "tokenized-stock": {
+      "name": "tokenized-stock",
+      "description": "Tokenized stocks are tokenized derivatives that represent traditio>
+    }    },
+    "utility-token": {
+      "name": "utility-token",
+      "description": "Tokens that are designed to be spent within a certain blockchain e>
+    },
+    "tokenized-stock": {
+      "name": "tokenized-stock",
+      "description": "Tokenized stocks are tokenized derivatives that represent traditio>
+    }"logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/CbNYA9n3927uXUukee2Hf4tm3xxkffJPPZvGazc2EAH1/logo.png",
       "tags": [
         "ethereum",
         "wrapped",
@@ -184615,6 +184631,14 @@
       "tags": [
         "social-token"
       ]
+    },    {
+      "chainId": 101,
+      "address": "DpMaZWZfvoVDY2hnAX32ZtkCeoHK827oNacB5g5xWkzo",
+      "symbol": "K11",
+      "name": "K11 Coin",
+      "decimals": 9,
+      "logoURI": "https://gateway.pinata.cloud/ipfs/bafkreigeje4uerqii3vzphso7we6qkscjp6kb24hfcnxb4fsp266vnavsm",
+      "tags": ["utility", "payments"]
     }
   ],
   "version": {
